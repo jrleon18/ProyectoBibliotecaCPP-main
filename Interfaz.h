@@ -1,5 +1,4 @@
-#ifndef INTERFAZ_H
-#define INTERFAZ_H
+#pragma once
 
 #include "miniwin.h"
 #include "AVL.h"
@@ -98,4 +97,3 @@ public:
 
     void iniciar(AVL& arbol);
 };
-#endif

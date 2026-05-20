@@ -1,5 +1,4 @@
-#ifndef GESTORARCHIVOS_H
-#define GESTORARCHIVOS_H
+#pragma once
 
 #include "AVL.h"
 
@@ -11,5 +10,3 @@ public:
 
     static void guardarLibros(AVL& arbol);
 };
-
-#endif

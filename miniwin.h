@@ -10,8 +10,7 @@
 // VERSION: 0.2.2
 
 
-#ifndef _MINIWIN_H_
-#define _MINIWIN_H_
+#pragma once
 
 #include <iostream>
 
@@ -74,6 +73,3 @@ enum {
 };
 
 } // namespace miniwin
-
-#endif
-

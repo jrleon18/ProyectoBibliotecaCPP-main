@@ -1,5 +1,4 @@
-#ifndef USUARIO_H
-#define USUARIO_H
+#pragma once
 
 #include <string>
 
@@ -10,5 +9,3 @@ public:
     int id;
     string nombre;
 };
-
-#endif

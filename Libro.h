@@ -1,5 +1,4 @@
-#ifndef LIBRO_H
-#define LIBRO_H
+#pragma once
 
 #include <string>
 
@@ -13,5 +12,3 @@ public:
     string categoria;
     bool disponible;
 };
-
-#endif

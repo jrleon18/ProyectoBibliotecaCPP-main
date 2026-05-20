@@ -1,5 +1,4 @@
-#ifndef AVL_H
-#define AVL_H
+#pragma once
 
 #include "NodoAVL.h"
 #include <iostream>
@@ -57,5 +56,3 @@ public:
     bool devolverLibro(int id);
 
 };
-
-#endif

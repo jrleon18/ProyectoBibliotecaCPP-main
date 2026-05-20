@@ -1,5 +1,4 @@
-#ifndef NODOAVL_H
-#define NODOAVL_H
+#pragma once
 
 #include "Libro.h"
 
@@ -19,5 +18,3 @@ public:
         altura = 1;
     }
 };
-
-#endif

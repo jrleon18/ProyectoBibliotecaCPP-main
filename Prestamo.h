@@ -1,5 +1,4 @@
-#ifndef PRESTAMO_H
-#define PRESTAMO_H
+#pragma once
 
 #include <queue>
 #include <string>
@@ -39,5 +38,3 @@ public:
 
     vector<Solicitud> obtenerRealizados();
 };
-
-#endif

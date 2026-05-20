@@ -1,5 +1,4 @@
-#ifndef GRAFOLIBROS_H
-#define GRAFOLIBROS_H
+#pragma once
 
 #include <map>
 #include <vector>
@@ -28,5 +27,3 @@ public:
     void generarRelaciones(
     vector<Libro> libros);
 };
-
-#endif
